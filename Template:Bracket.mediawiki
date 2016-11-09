@@ -1,0 +1,304 @@
+{| border=0 cellpadding=0 cellspacing=0 style="font-size: 90%; margin:1em 2em 1em 1em;"
+| &nbsp;
+| colspan="3" style="text-align:center;border:1px solid #aaa;background-color:#f2f2f2;" |{{{RD1|First Round}}}
+| &nbsp;
+| &nbsp;
+| colspan="3" style="text-align:center;border:1px solid #aaa;background-color:#f2f2f2;" |{{{RD2|Second Round}}}
+| &nbsp;
+| &nbsp;
+| colspan="3" style="text-align:center;border:1px solid #aaa;background-color:#f2f2f2;" |{{{RD3|Third Round}}}
+
+|-
+| width=1|&nbsp;
+| width=25|&nbsp;
+| width=125|&nbsp;
+| width=25|&nbsp;
+| width=5|&nbsp;
+| width=5|&nbsp;
+| width=25|&nbsp;
+| width=125|&nbsp;
+| width=25|&nbsp;
+| width=5|&nbsp;
+| width=5|&nbsp;
+| width=25|&nbsp;
+| width=125|&nbsp;
+| width=25|&nbsp;
+
+|-
+| &nbsp;
+| colspan="3" style="text-align:center;" |Winner's Bracket 
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed1|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team1|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score1|&nbsp;}}}
+| style="border-width:0 0 1px 0; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed2|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team2|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score2|&nbsp;}}}
+| style="border-width:1px 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 1px 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed1|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team1|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score1|&nbsp;}}}
+| style="border-width:0 0 1px 0; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:1px 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed2|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team2|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score2|&nbsp;}}}
+| style="border-width:1px 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed3|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team3|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score3|&nbsp;}}}
+| style="border-width:0 1px 1px 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+| colspan="3"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed4|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team4|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score4|&nbsp;}}}
+| style="border-width:1px 0 0 0; border-style:solid;border-color:black;"|&nbsp;
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| colspan="9"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 1px 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD3-seed1|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD3-team1|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD3-score1|&nbsp;}}}
+
+|-
+| colspan="9"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:1px 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD3-seed2|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD3-team2|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD3-score2|&nbsp;}}}
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed5|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team5|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score5|&nbsp;}}}
+| style="border-width:0 0 1px 0; border-style:solid;border-color:black;"|&nbsp;
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed6|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team6|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score6|&nbsp;}}}
+| style="border-width:1px 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+| colspan="3"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 1px 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed3|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team3|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score3|&nbsp;}}}
+| style="border-width:0 1px 1px 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:1px 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed4|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team4|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score4|&nbsp;}}}
+| style="border-width:1px 0 0 0; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed7|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team7|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score7|&nbsp;}}}
+| style="border-width:0 1px 1px 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD1-seed8|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD1-team8|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD1-score8|&nbsp;}}}
+| style="border-width:1px 0 0 0; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+|colspan="6"| &nbsp;
+| colspan="3" style="text-align:center;" |Loser's Bracket
+
+|-
+|colspan="6"| &nbsp; 
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed5|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team5|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score5|&nbsp;}}}
+| style="border-width:0 0 1px 0; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+|colspan="6"| &nbsp; 
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed6|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team6|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score6|&nbsp;}}}
+| style="border-width:1px 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 1px 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD3-seed3|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD3-team3|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD3-score3|&nbsp;}}}
+
+|-
+| colspan="10"| &nbsp;
+| style="border-width:1px 0 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD3-seed4|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD3-team4|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD3-score4|&nbsp;}}}
+
+|-
+|colspan="6"| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed7|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team7|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score7|&nbsp;}}}
+| style="border-width:0 0 1px 0; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+|colspan="6"| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD2-seed8|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD2-team8|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD2-score8|&nbsp;}}}
+| style="border-width:1px 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 1px 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD3-seed5|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD3-team5|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD3-score5|&nbsp;}}}
+
+|-
+| colspan="10"| &nbsp;
+| style="border-width:1px 0 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD3-seed6|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD3-team6|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD3-score6|&nbsp;}}}
+|}
+
+{| border=0 cellpadding=0 cellspacing=0 style="font-size: 90%; margin:1em 2em 1em 1em;"
+| &nbsp;
+| colspan="3" style="text-align:center;border:1px solid #aaa;background-color:#f2f2f2;" |{{{RD4|Semifinals}}}
+| &nbsp;
+| &nbsp;
+| colspan="3" style="text-align:center;border:1px solid #aaa;background-color:#f2f2f2;" |{{{RD5|Finals}}}
+| &nbsp;
+| &nbsp;
+| colspan="3" style="text-align:center;border:1px solid #aaa;background-color:#f2f2f2;" |{{{RD6|if needed}}}
+
+|-
+| width=1|&nbsp;
+| width=25|&nbsp;
+| width=125|&nbsp;
+| width=25|&nbsp;
+| width=5|&nbsp;
+| width=5|&nbsp;
+| width=25|&nbsp;
+| width=125|&nbsp;
+| width=25|&nbsp;
+| width=5|&nbsp;
+| width=5|&nbsp;
+| width=25|&nbsp;
+| width=125|&nbsp;
+| width=25|&nbsp;
+
+|-
+| &nbsp;
+| colspan="3" style="text-align:center;" |Re-ordered Semi-finals
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD4-seed1|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD4-team1|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD4-score1|&nbsp;}}}
+| style="border-width:0 0 1px 0; border-style:solid;border-color:black;"|&nbsp;
+|colspan="5"| &nbsp;
+| style="border-width:0 0 1px 0; border-style:dotted;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD6-seed1|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD6-team1|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD6-score1|&nbsp;}}}
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD4-seed2|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD4-team2|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD4-score2|&nbsp;}}}
+| style="border-width:1px 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+|colspan="3"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:dotted;border-color:black;"|&nbsp;
+| style="border-width:1px 0 0 1px; border-style:dotted;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD6-seed2|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD6-team2|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD6-score2|&nbsp;}}}
+
+|-
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 1px 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD5-seed1|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD5-team1|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD5-score1|&nbsp;}}}
+| style="border-width:0 1px 1px 0; border-style:dotted;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:dotted;border-color:black;"|&nbsp;
+
+|-
+| colspan="4"| &nbsp;
+| style="border-width:0 1px 0 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:1px 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD5-seed2|&nbsp;}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD5-team2|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD5-score2|&nbsp;}}}
+| style="border-width:1px 0 0 0; border-style:dotted;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD4-seed3|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD4-team3|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD4-score3|&nbsp;}}}
+| style="border-width:0 1px 1px 0; border-style:solid;border-color:black;"|&nbsp;
+| style="border-width:0 0 0 1px; border-style:solid;border-color:black;"|&nbsp;
+
+|-
+| &nbsp;
+| style="text-align:center;background-color:#f2f2f2;border:1px solid #aaa;"| {{{RD4-seed4|}}}
+| style="border:1px solid #aaa;background-color:#f9f9f9;" | &nbsp;{{{RD4-team4|&nbsp;}}}
+| style="text-align:center;border:1px solid #aaa;background-color:#f9f9f9;" | {{{RD4-score4|&nbsp;}}}
+| style="border-width:1px 0 0 0; border-style:solid;border-color:black;"|&nbsp;
+|}<noinclude>
+{{documentation}}
+[[Category:8-Team bracket templates]]
+</noinclude>
